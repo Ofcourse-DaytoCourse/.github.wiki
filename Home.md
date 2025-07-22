@@ -5,12 +5,8 @@ AI 기반 데이트 코스 추천 생성 서비스
 
 ## Architecture
 
-<details>
-    <summary>System Workflow</summary>
-    <div markdown="1">
-
-
-</details>
+## System Workflow
+ 
 
 ## Database
 
